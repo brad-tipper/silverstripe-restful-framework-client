@@ -15,3 +15,13 @@ updates:
       major:
         patterns: ["*"]
         update-types: [major]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Pacific/Auckland
+    groups:
+      actions:
+        patterns: ["*"]
+        update-types: [minor, patch]
