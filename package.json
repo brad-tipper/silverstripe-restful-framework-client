@@ -1,6 +1,6 @@
 {
   "name": "@brad-tipper/silverstripe-restful-framework-client",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "Client runtime for apps talking to a silverstripe-restful-framework API: session store, refresh-on-401, error helpers, TanStack Query client preset, hey-api preset, e2e helpers.",
   "type": "module",
@@ -19,7 +19,8 @@
     },
     "./query": "./src/query.ts",
     "./notifications": "./src/notifications/index.ts",
-    "./push": "./src/push/index.ts"
+    "./push": "./src/push/index.ts",
+    "./maintenance": "./src/maintenance/index.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
