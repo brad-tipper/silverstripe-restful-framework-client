@@ -15,6 +15,10 @@ Notifications (for an API on silverstripe-restful-framework 0.3.2 or later):
 - `./notifications` - `createNotificationHooks(api)` for the in-app panel (paging, optimistic read and dismiss), plus `isInAppPath`, `notificationAge` and `badgeLabel`.
 - `./push` - `createPushController` turns push on and off for a device; `usePushLifecycle` registers on sign-in, releases on sign-out and reports taps; `usePushSetting` backs the switch in the panel. The app passes in `expo-notifications`, and `null` on web. Nothing prompts for permission except `enable()`.
 
+Installed app versions (for an API on silverstripe-restful-framework 0.3.11 or later):
+
+- `./installs` - `createInstallReporter` sends this device's version, build and update to the API, and `useAppInstallReport` runs it on sign-in and on each return to the foreground. The app passes in `react-native-device-info` (a native dependency) and `expo-updates`, and `null` for the device on web.
+
 Ticket, contact and feedback hooks live in [service-desk-client](https://github.com/brad-tipper/service-desk-client).
 
 The generated SDK lives in each app (`src/api/generated`) and is committed.
