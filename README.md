@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # silverstripe-restful-framework-client
 
 Client runtime for apps talking to a [silverstripe-restful-framework](https://github.com/brad-tipper/silverstripe-restful-framework) API. Opinionated: server state is **TanStack Query** (a required peer dependency) on top of a hey-api generated SDK.
